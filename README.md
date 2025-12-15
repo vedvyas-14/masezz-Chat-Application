@@ -1,16 +1,9 @@
-# massez
+# Massez
 
-A new Flutter project.
+Masezz is a Flutter-based chat application that implements real-time text messaging with Firebase authentication and database integration. The project emphasizes responsive UI, organized code structure, and efficient state handling. Media sharing features are planned but currently limited due to Firebase storage and usage constraints.
 
-## Getting Started
+# Current Limitations
 
-This project is a starting point for a Flutter application.
+Media (image/video) sharing is disabled due to Firebase storage and billing constraints
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The project currently focuses on text-based messaging
